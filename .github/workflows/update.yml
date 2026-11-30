@@ -52,5 +52,5 @@ jobs:
           body: ${{ steps.patch-notes.outputs.patchnotes }}
           title: ${{ steps.patch-notes.outputs.releasename }}
           branch: ${{ steps.patch-notes.outputs.branchname }}
-          author: projectmanager-bot[bot] <5985258+projectmanager-bot[bot]@users.noreply.github.com>
-          committer: projectmanager-bot[bot] <5985258+projectmanager-bot[bot]@users.noreply.github.com>
+          author: projectmanager-bot[bot] <362883980+projectmanager-bot[bot]@users.noreply.github.com>
+          committer: projectmanager-bot[bot] <362883980+projectmanager-bot[bot]@users.noreply.github.com>

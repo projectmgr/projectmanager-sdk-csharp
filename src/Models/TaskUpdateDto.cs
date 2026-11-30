@@ -103,7 +103,7 @@ namespace ProjectManager.SDK.Models
         public int? PlannedEffort { get; set; }
 
         /// <summary>
-        /// The planned cost for this Task.  Cannot be negative.
+        /// The planned cost for this Task.  Cannot be negative or more than 90,000,000,000,000.
         /// </summary>
         public decimal? PlannedCost { get; set; }
 
@@ -147,7 +147,8 @@ namespace ProjectManager.SDK.Models
         public int? ActualDuration { get; set; }
 
         /// <summary>
-        /// If set, this represents the actual tracked cost for this Task.
+        /// If set, this represents the actual tracked cost for this Task.  Cannot be negative or more than
+        /// 90,000,000,000,000.
         /// </summary>
         public decimal? ActualCost { get; set; }
 
@@ -188,7 +189,12 @@ namespace ProjectManager.SDK.Models
         public bool? BreakRecurrency { get; set; }
 
         /// <summary>
-        /// Object contains data to move task to another project
+        /// Object contains data to move task to another project.
+        ///
+        /// Moving a Task creates a new Task in the other project and deletes this one, so the Task&#39;s id
+        /// changes: the response&#39;s `id` is the new Task&#39;s id, and this id no longer finds it. Its
+        /// assignees, tags, todos, custom field values, comments and files (and its time entries, when
+        /// kept) move to the new Task; its dependencies are removed. A summary Task can&#39;t be moved.
         /// </summary>
         public MoveTaskToProjectDto MoveToProject { get; set; }
     }

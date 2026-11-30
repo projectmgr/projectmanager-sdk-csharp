@@ -35,11 +35,19 @@ jobs:
             SdkGenerator get-patch-notes -p ./sdk-config.json
             echo EOF
           } >> $GITHUB_OUTPUT
+
+      - name: Create bot token
+        id: app-token
+        uses: actions/create-github-app-token@v3
+        with:
+          client-id: ${{ secrets.BOT_APP_ID }}
+          private-key: ${{ secrets.BOT_PRIVATE_KEY }}
           
       - name: Create Pull Request
         id: cpr
         uses: peter-evans/create-pull-request@v6
         with:
+          token: ${{ steps.app-token.outputs.token }}
           commit-message: ${{ steps.patch-notes.outputs.patchnotes }}
           body: ${{ steps.patch-notes.outputs.patchnotes }}
           title: ${{ steps.patch-notes.outputs.releasename }}

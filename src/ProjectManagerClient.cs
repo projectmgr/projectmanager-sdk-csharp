@@ -9,7 +9,7 @@
  * @author     ProjectManager.com <support@projectmanager.com>
  *             
  * @copyright  ProjectManager.com, Inc.
- * @version    2026.166.295
+ * @version    2026.166.324
  * @link       https://github.com/projectmgr/projectmanager-sdk-csharp
  */
 
@@ -39,7 +39,7 @@ namespace ProjectManager.SDK
         /// <summary>
         /// The version of the SDK
         /// </summary>
-        public const string SdkVersion = "2026.166.295";
+        public const string SdkVersion = "2026.166.324";
         
         private readonly string _apiUrl;
         private readonly HttpClient _client;
@@ -188,6 +188,41 @@ namespace ProjectManager.SDK
         /// API methods related to ProjectChargeCode
         /// </summary>
         public IProjectChargeCodeClient ProjectChargeCode { get; }
+
+        /// <summary>
+        /// API methods related to ProjectCost
+        /// </summary>
+        public IProjectCostClient ProjectCost { get; }
+
+        /// <summary>
+        /// API methods related to ProjectCostCategory
+        /// </summary>
+        public IProjectCostCategoryClient ProjectCostCategory { get; }
+
+        /// <summary>
+        /// API methods related to ProjectCostComment
+        /// </summary>
+        public IProjectCostCommentClient ProjectCostComment { get; }
+
+        /// <summary>
+        /// API methods related to ProjectCostFile
+        /// </summary>
+        public IProjectCostFileClient ProjectCostFile { get; }
+
+        /// <summary>
+        /// API methods related to ProjectCostHistory
+        /// </summary>
+        public IProjectCostHistoryClient ProjectCostHistory { get; }
+
+        /// <summary>
+        /// API methods related to ProjectCostTag
+        /// </summary>
+        public IProjectCostTagClient ProjectCostTag { get; }
+
+        /// <summary>
+        /// API methods related to ProjectCostUnit
+        /// </summary>
+        public IProjectCostUnitClient ProjectCostUnit { get; }
 
         /// <summary>
         /// API methods related to ProjectCustomer
@@ -403,6 +438,13 @@ namespace ProjectManager.SDK
             NptTodos = new NptTodosClient(this);
             Project = new ProjectClient(this);
             ProjectChargeCode = new ProjectChargeCodeClient(this);
+            ProjectCost = new ProjectCostClient(this);
+            ProjectCostCategory = new ProjectCostCategoryClient(this);
+            ProjectCostComment = new ProjectCostCommentClient(this);
+            ProjectCostFile = new ProjectCostFileClient(this);
+            ProjectCostHistory = new ProjectCostHistoryClient(this);
+            ProjectCostTag = new ProjectCostTagClient(this);
+            ProjectCostUnit = new ProjectCostUnitClient(this);
             ProjectCustomer = new ProjectCustomerClient(this);
             ProjectField = new ProjectFieldClient(this);
             ProjectFile = new ProjectFileClient(this);

@@ -9,7 +9,7 @@
  * @author     ProjectManager.com <support@projectmanager.com>
  *             
  * @copyright  ProjectManager.com, Inc.
- * @version    2026.166.295
+ * @version    2026.166.324
  * @link       https://github.com/projectmgr/projectmanager-sdk-csharp
  */
 
@@ -135,6 +135,34 @@ namespace ProjectManager.SDK
         /// API methods related to ProjectChargeCode
         /// </summary>
         IProjectChargeCodeClient ProjectChargeCode { get; }
+        /// <summary>
+        /// API methods related to ProjectCost
+        /// </summary>
+        IProjectCostClient ProjectCost { get; }
+        /// <summary>
+        /// API methods related to ProjectCostCategory
+        /// </summary>
+        IProjectCostCategoryClient ProjectCostCategory { get; }
+        /// <summary>
+        /// API methods related to ProjectCostComment
+        /// </summary>
+        IProjectCostCommentClient ProjectCostComment { get; }
+        /// <summary>
+        /// API methods related to ProjectCostFile
+        /// </summary>
+        IProjectCostFileClient ProjectCostFile { get; }
+        /// <summary>
+        /// API methods related to ProjectCostHistory
+        /// </summary>
+        IProjectCostHistoryClient ProjectCostHistory { get; }
+        /// <summary>
+        /// API methods related to ProjectCostTag
+        /// </summary>
+        IProjectCostTagClient ProjectCostTag { get; }
+        /// <summary>
+        /// API methods related to ProjectCostUnit
+        /// </summary>
+        IProjectCostUnitClient ProjectCostUnit { get; }
         /// <summary>
         /// API methods related to ProjectCustomer
         /// </summary>

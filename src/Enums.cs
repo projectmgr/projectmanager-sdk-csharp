@@ -90,6 +90,37 @@ namespace ProjectManager.SDK
     /// <summary>
     /// To prevent enum parsing errors, all enums are rendered as constants.
     /// </summary>
+    public static class ProjectCostCategoryColourValues
+    {
+        public const string Grey = "Grey";
+        public const string Teal = "Teal";
+        public const string Blue = "Blue";
+        public const string Purple = "Purple";
+        public const string Pink = "Pink";
+        public const string Orange = "Orange";
+    }
+
+    /// <summary>
+    /// To prevent enum parsing errors, all enums are rendered as constants.
+    /// </summary>
+    public static class ProjectCostSourceValues
+    {
+        public const string ItemisedCost = "ItemisedCost";
+        public const string ResourceCost = "ResourceCost";
+    }
+
+    /// <summary>
+    /// To prevent enum parsing errors, all enums are rendered as constants.
+    /// </summary>
+    public static class ProjectCostTypeValues
+    {
+        public const string Planned = "Planned";
+        public const string Actual = "Actual";
+    }
+
+    /// <summary>
+    /// To prevent enum parsing errors, all enums are rendered as constants.
+    /// </summary>
     public static class ProjectPermissionValues
     {
         public const string Guest = "Guest";
